@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-# 안녕하세요 저는 선예린 입니다!!!
 
 <!--
 **dut091103/dut091103** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
